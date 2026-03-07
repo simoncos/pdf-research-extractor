@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-research-extractor"
+version = "0.1.0"
+description = "Extract structured content from research papers (text, tables, figures, references)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "RedPiggy", email = "redpiggy@simoncos.github.io"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
+keywords = ["pdf", "extraction", "research", "academic", "tables", "references"]
+requires-python = ">=3.10"
+dependencies = [
+    "PyMuPDF>=1.24.0",
+    "pdfplumber>=0.11.0",
+    "pdfx>=1.0.0a3",
+    "pandas>=2.0.0",
+    "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=24.0.0",
+    "ruff>=0.3.0",
+    "mypy>=1.8.0",
+]
+docs = [
+    "mkdocs>=1.5.0",
+    "mkdocs-material>=9.5.0",
+]
+advanced = [
+    "unstructured[pdf]>=0.12.0",
+    "nougat-ocr>=0.1.17",
+]
+
+[project.urls]
+Homepage = "https://github.com/redpiggy-cyber/pdf-research-extractor"
+Repository = "https://github.com/redpiggy-cyber/pdf-research-extractor.git"
+Issues = "https://github.com/redpiggy-cyber/pdf-research-extractor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ['py310', 'py311', 'py312']
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

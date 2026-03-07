@@ -1,0 +1,23 @@
+# Core extraction libraries
+PyMuPDF>=1.24.0          # Fast PDF text, images, metadata
+pdfplumber>=0.11.0       # Table extraction with visual debugging
+pdfx>=1.0.0a3            # Reference extraction
+
+# Optional: Advanced features
+# unstructured[pdf]>=0.12.0  # Semantic chunking (optional)
+# nougat-ocr>=0.1.17         # Neural extraction (optional, heavy)
+
+# Utilities
+pandas>=2.0.0            # Table handling
+Pillow>=10.0.0           # Image processing
+
+# Development
+pytest>=8.0.0            # Testing
+pytest-cov>=4.0.0        # Coverage
+black>=24.0.0            # Code formatting
+ruff>=0.3.0              # Linting
+mypy>=1.8.0              # Type checking
+
+# Documentation
+mkdocs>=1.5.0            # Docs site
+mkdocs-material>=9.5.0   # Theme
